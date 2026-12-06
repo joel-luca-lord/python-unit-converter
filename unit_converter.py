@@ -24,6 +24,6 @@ elif convert_from.lower() in ["yards", "yard", "yds", "yd"]:
     elif convert_to.lower() in ["feet", "foot", "ft"]:
         print("Result: " + str(number_of_yards) + " Yards = " + str(round(number_of_yards * 3)) + " Feet")
     else:
-        print("Please Enter either Inches or Feet")
+        print("Please Enter either Inches or Feet.")
 else:
     print("Please Enter either Inches, Feet or Yards.")
